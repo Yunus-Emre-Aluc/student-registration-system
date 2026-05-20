@@ -1,0 +1,8 @@
+
+name: yunus emre
+course: dif
+midterm grade: 18.0
+final grade: 60.0
+student no:23849279384
+department/class year:computer eng/2
+average: 43.2 DD Passed
